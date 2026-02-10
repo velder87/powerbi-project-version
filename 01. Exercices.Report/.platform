@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "01. Exercices"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2d52517c-1917-49e0-a69b-de63fbdb9f4c"
+  }
+}
